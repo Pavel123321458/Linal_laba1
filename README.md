@@ -1,0 +1,1 @@
+# Linal_laba1
